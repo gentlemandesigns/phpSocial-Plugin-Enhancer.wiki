@@ -1,5 +1,3 @@
-Copy the plugin_enhancer folder from the provided archive to your [phpSocial](http://bit.ly/2Na83bV) installation plugins folder.
-
-**Default folder structure looks like this:**
-```root > plugins```
-Now go to your [phpSocial](http://bit.ly/2Na83bV) admin panel, to the **Plugins** page and activate **Plugin Enhancer by GentlemanDesigns** plugin. Enjoy.
+1. Clone the repository
+2. Copy to your website `plugins` folder the folder `plugins` from the clone.
+3. Activate on your admin panel.
